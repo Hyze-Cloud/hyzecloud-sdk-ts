@@ -262,6 +262,21 @@ npm trust github @hyze-cloud/sdk --file release.yml --repo Hyze-Cloud/hyzecloud-
 
 There is no `NPM_TOKEN` anywhere — npm is restricting tokens that bypass 2FA for direct publishing.
 
+## Guides
+
+Step-by-step guides that end with the project online (Node.js and Bun):
+
+- [Host a Node.js API 24/7](https://hyzecloud.com/en-us/guias/como-hospedar-uma-api-node?utm_source=npm&utm_medium=readme&utm_campaign=guides)
+- [Host a Discord bot (discord.js) 24/7](https://hyzecloud.com/en-us/guias/como-hospedar-bot-discord?utm_source=npm&utm_medium=readme&utm_campaign=guides)
+- [Discord bot with PostgreSQL: XP, /rank and /top](https://hyzecloud.com/en-us/guias/bot-discord-com-banco-de-dados?utm_source=npm&utm_medium=readme&utm_campaign=guides)
+- [Host a WhatsApp bot 24/7](https://hyzecloud.com/en-us/guias/como-hospedar-bot-whatsapp?utm_source=npm&utm_medium=readme&utm_campaign=guides)
+- [Node.js hosting in Brazil: what to look for](https://hyzecloud.com/en-us/guias/hospedagem-node-js-brasil?utm_source=npm&utm_medium=readme&utm_campaign=guides)
+
+Open-source projects:
+
+- [Discord ticket bot](https://github.com/Hyze-Cloud/bot-ticket-discord) · open-source starter you can deploy as is
+- [WhatsApp sticker bot](https://github.com/Hyze-Cloud/bot-figurinha-whatsapp) · open-source starter you can deploy as is
+
 ## Docs
 
 - [Hyze Cloud Docs](https://docs.hyzecloud.app)
